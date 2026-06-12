@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .dark{
+            background-color: black;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <button class="themeBtn"onClick="changeTheme()">Dark</button>
+    <h1>Time of India</h1>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Consectetur fugiat consequatur doloribus numquam perferendis facilis, quod aliquam fugit architecto ad quisquam ullam totam magnam ipsa voluptatum dolore fuga delectus inventore.
+    Qui, animi cum soluta eveniet debitis vero eligendi ad officiis sed porro error incidunt provident et. Sint perferendis in hic dolorem fuga quasi animi provident consequatur dolorum. Commodi, et ad!
+    Delectus, quisquam? Recusandae, tempore aliquam quasi ipsa illum omnis dolorum quam saepe eaque quos sequi fuga earum debitis est harum labore consequuntur expedita laudantium quibusdam iusto? Eius rem velit totam.
+    Quaerat a facere ducimus voluptas, dignissimos placeat reiciendis perspiciatis et, tenetur vel eum eligendi omnis hic. Corporis nemo deserunt, odit repudiandae harum itaque deleniti, sunt, similique inventore impedit asperiores corrupti.
+    Unde autem mollitia odio doloremque a enim provident accusantium eius tempore! Consequuntur ea numquam distinctio deleniti, enim possimus sint dolorem repellendus, ratione tempora voluptatum assumenda, sed suscipit incidunt nisi facilis.
+    Sapiente iusto obcaecati hic, delectus, nobis, illo harum sed ratione earum aliquam asperiores aperiam tenetur doloremque! Veritatis quas facere non culpa libero natus? Eveniet voluptates nobis earum distinctio illo nesciunt!
+    Quam dolores, illo doloremque at hic recusandae similique ea cupiditate adipisci veritatis! In magni iure aperiam accusantium autem nisi sed eum similique delectus, temporibus ducimus molestiae earum rem. Eveniet, rerum.
+    Neque quas voluptates maxime officia debitis error, vitae voluptatum nulla maiores quis aliquid laudantium ab modi eos consequatur! Aperiam quia, et delectus laboriosam molestiae aut quas rem. Nulla, provident at.</p>
+    <script>
+        let btn=document.querySelector('.themeBtn')
+        let body=document.body;
+        function changeTheme(){
+            body.classList.toggle('dark')
+            if(btn.innerText=='Dark'){
+            btn.innerText='light'
+            }else{
+                btn.innerText='Dark'
+            }
+        }
+    </script>
+</body>
+</html>

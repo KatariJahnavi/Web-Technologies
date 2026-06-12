@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            padding: 30px;
+            text-align: center;
+        }
+
+        form {
+            padding: 20px;
+            font-size: 25px;
+        }
+
+        button {
+            font-size: 25px;
+            padding: 15px 30px;
+            margin: 10px;
+        }
+    </style>
+</head>
+<body>
+    <form>
+        <label>a:
+            <input type="text" class="a">
+        </label>
+
+        <label>b:
+            <input type="text" class="b">
+        </label>
+
+        <h1>Value: <span class="span">0</span></h1>
+    </form>
+
+    <div class="operation">
+        <button class="add">Add</button>
+        <button class="sub">Sub</button>
+        <button class="mul">Mul</button>
+    </div>
+
+    <script>
+       
+        let a = document.querySelector(".a");
+        let b = document.querySelector(".b");
+        let result = document.querySelector(".span");
+        let add = document.querySelector(".add");
+        let sub = document.querySelector(".sub");
+        let mul = document.querySelector(".mul");
+
+
+        add.addEventListener("click", function () {
+            let sum = Number(a.value) + Number(b.value);
+            result.innerText = sum;
+        });
+        sub.addEventListener("click", function () {
+            let sum = Number(a.value) - Number(b.value);
+            result.innerText = sum;
+        });
+        mul.addEventListener("click", function () {
+            let sum = Number(a.value) * Number(b.value);
+            result.innerText = sum;
+        });
+    </script>
+
+</body>
+
+</html>

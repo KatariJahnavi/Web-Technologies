@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            heigth: 100vh;
+        }
+        .flex{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        section{
+            height: 500px;
+            width: 600px;
+            border: 2px solid black;
+            background-color: aqua;
+        }
+        div{
+            height: 300px;
+            width: 400px;
+            border: 2px dashed white;
+            background-color: blueviolet;
+        }
+        button{
+            padding: 10px 20px;
+            font-size: 24px;
+            background-color: aquamarine;
+            color: black;
+        }
+    </style>
+</head>
+<body class="flex">
+    <section class="flex">
+        <div class="flex">
+            <button>Click</button>
+        </div>
+    </section>
+    <script>
+        let body=document.body;
+        let btn=document.querySelector('button')
+        let div=document.querySelector('div')
+        let sec=document.querySelector('section')
+        body.addEventListener('click',(e)=>{
+            e.stopPropagation()
+            console.log("Body is clicked");
+            
+        })
+        div.addEventListener('click',(e)=>{
+            e.stopPropagation()
+            console.log("div is clicked");
+            
+        })
+        sec.addEventListener('click',(e)=>{
+            e.stopPropagation()
+            console.log("section is clicked");
+            
+        })
+        btn.addEventListener('click',(e)=>{
+            e.stopPropagation()
+            console.log("btn is clicked");
+            
+        })
+    </script>
+    
+</body>
+</html>

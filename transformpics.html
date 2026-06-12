@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            margin: 0px auto;
+            height: 100vh;
+        }
+        .container{
+            display: flex;
+            gap: 80px;
+            margin-top: 100px;
+            position: relative;
+            
+            
+
+        }
+        .ironman{
+            height: 250px;
+            width: 200px;
+            border: 2px solid black;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+         .hulk{
+            height: 250px;
+            width: 200px;
+            border: 2px solid black;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+         .spiderman{
+            height: 250px;
+            width: 200px;
+            border: 2px solid black;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+         .superman{
+            height: 250px;
+            width: 200px;
+            border: 2px solid black;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+        img{
+            height: 250px;
+            width: 200px;
+            border-radius: 30px;
+            overflow: hidden;
+        }
+        img:hover{
+            transition-duration:transform .4s ease-in-out;
+            transform:scale(2);
+            transition: 4s;
+        }
+        .span{
+            /* align-items: center;
+            color:white;
+            z-index: 10;
+            margin; */
+            -webkit-text-stroke: 4px white;
+             font-size: 120px;
+            font-family: sans-serif;
+            font-weight: 700;
+            position: absolute;
+            bottom: 20px;
+            left: -30px;
+            position:absolute;
+        }
+        h2{
+            position:absolute;
+            color: white;
+        }
+        
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="ironman">
+           
+            <img src="https://static.wikia.nocookie.net/marvelcinematicuniverse/images/9/9d/Iron_Man_Infobox.jpg/revision/latest?cb=20240802142023" alt="">
+            <h2>Ironman</h2>
+        </div>
+        <div class="hulk">
+            <img src="https://m.media-amazon.com/images/I/71EE+ixfh1L._AC_UF894,1000_QL80_.jpg" alt="">
+        </div>
+        <div class="spiderman">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d6/Superman_Man_of_Steel.jpg/250px-Superman_Man_of_Steel.jpg" alt="">
+        </div>
+        <div class="superman">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTaTN5G3KlZWiyfdMwcd8xKfXsyvQC5yEbVEw&s" alt="">
+        </div>
+    </div>
+</body>
+</html>

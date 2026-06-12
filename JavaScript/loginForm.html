@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        Eamil <input type="email" class="email">
+        Password <input type="password" class="pwd">
+        <button>Submit</button>
+    </form>
+    <script>
+        let form=document.querySelector('form')
+        let email=document.querySelector('.email')
+        let pwd=document.querySelector('.pwd')
+        form.addEventListener('submit',(e)=>{
+            e.preventDefault() 
+            console.log({
+                email:email.value,
+                password:pwd.value
+            });
+            
+        })
+    </script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0px;
+            box-sizing: border-box;
+            
+            
+        }
+        .container{
+             
+            background-color: darkmagenta;
+            width: 670px;
+            height: 360px;
+            display: grid;
+            border: 2px solid ;
+            grid-template-columns:  auto auto auto auto;
+            grid-template-rows: auto auto auto ;
+            padding: 10px 10px;
+            gap: 20px;
+            grid-row: 1/4;
+            grid-column: 1/4;
+            margin: auto auto;
+           
+          
+            
+        }
+        .box{
+            width: 120px;
+            height: 70px;
+            border:2px solid white;
+            grid-template-columns:  auto auto auto auto;
+            grid-template-rows: auto auto auto ;
+            padding: 10px 10px;
+            
+            
+            
+            
+            
+        }
+        .box1{
+            background-color: rgba(18, 197, 18, 0.912);
+         }
+        .box4{
+            background-color: rgba(231, 30, 30, 0.853);
+        }
+        .box6{
+            background-color:rgb(231, 151, 53);
+        }
+        /* .b1{
+            grid-column: 1/4;
+            grid-row: 1/2;
+        }
+        .b4{
+            grid-column: 1/2;
+            grid-row: 2/3;
+        }
+        .b6{
+
+        } */
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+        <div class="box1 b1"></div>
+        <div class="box1 b1"></div>
+        <div class="box1 b1"></div>
+        <div class="box4 b4" ></div>
+        <div class="box1 b1"></div>
+        <div class="box6 b6" ></div>
+        <div class="box4 b4"></div>
+        <div class="box1 b1"></div>
+        <div class="box1 b1"></div>
+        <div class="box4 b4"></div>
+        <div class="box6 b6"></div>
+        <div class="box1 b1"></div>
+    </div>
+    </div>
+</body>
+</html>

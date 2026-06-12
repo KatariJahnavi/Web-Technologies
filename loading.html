@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display: flex;
+            height: 100vh;
+            align-items: center;
+            justify-content: center;
+        }
+        .loader{
+            height: 80px;
+            width: 400px;
+            border-radius: 50px;
+            border: 2px solid black;
+            overflow: hidden;
+        }
+        .bar{
+            height: 100%;
+            width: 10%;
+            background-color: red;
+            transition: 5s ease all;
+        }
+        .loader:hover .bar{
+            width: 100%;
+            background-color: greenyellow;
+        }
+    </style>
+</head>
+<body>
+    <div class="loader">
+        <div class="bar">
+
+        </div>
+    </div>
+</body>
+</html>

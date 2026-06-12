@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        * {
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            height: 100vh;
+            padding: 30px;
+            text-align: center;
+        }
+
+        form {
+            padding: 20px;
+            font-size: 25px;
+        }
+
+        button {
+            font-size: 25px;
+            padding: 15px 30px;
+            margin: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <form action="">
+        <label for="">email:
+            <input type="email" class="mail">
+        </label>
+        <label for="">password:
+            <input type="password" class="pwd">
+        </label>
+    </form>
+    <button class="sub">Login</button>
+
+    <script>
+        let mail = document.querySelector('.mail')
+        let pwd = document.querySelector('.pwd')
+        let submit = document.querySelector('.sub')
+
+
+        submit.addEventListener("click", function () {
+            if (mail.value == 'admin@gmail.com' && pwd.value == 'admin') {
+                console.log("Login Succesfully")
+            }
+            else {
+                console.log('Invalid user')
+            }
+        });
+    </script>
+</body>
+
+</html>

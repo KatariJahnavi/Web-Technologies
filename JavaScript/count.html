@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+       
+</head>
+<body>
+    <h1>Count is:<span class="count">0</span></h1>
+    <button class="inc">Increment</button>
+    <button class="dec">Decrement</button>
+    <button class="res">Reset</button>
+    <script>
+        let count=document.querySelector('.count')
+        let inc=document.querySelector('.inc')
+        let dec=document.querySelector('.dec')
+        let res=document.querySelector('.res')
+        inc.addEventListener('click',()=>{
+            count.textContent=parseInt(count.textContent)+1
+
+        })
+        dec.addEventListener('click',()=>{
+            count.textContent=parseInt(count.textContent)-1
+
+        })
+        res.addEventListener('click',()=>{
+            count.textContent=0
+
+        })
+
+
+
+    </script>
+
+</body>
+</html>

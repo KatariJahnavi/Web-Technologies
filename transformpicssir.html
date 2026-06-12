@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;padding: 0;
+            box-sizing: border-box;
+        }
+        .container{
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+        .cards{
+           width: 300px;
+           height: 350px;
+           border: 2px solid black;
+           border-radius: 20px;
+           overflow: hidden;
+           position: relative;
+        }
+        .cards img{
+            object-fit: cover; /* same as background size   */
+            height: 100%;
+            width: 100%;
+          object-position:  left top;  /* same as background position */
+          transition: 1s ease all;
+        }
+        .cards:hover img{
+           height: 150%;
+           width: 150%;
+        }
+        .cards h2{
+            position: absolute;
+            bottom: 10px;
+            left: 10px;
+            color: white;
+            opacity: 0;
+            transition: 1s ease all;
+        }
+        .cards:hover h2{
+            opacity: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="cards card1">
+            <img src="https://m.media-amazon.com/images/I/51vMWpnQgIL._AC_UF894,1000_QL80_.jpg" alt="">
+            <h2>Ironman</h2>
+        </div>
+        <div class="cards card2">
+            <img src="https://m.media-amazon.com/images/I/71EE+ixfh1L._AC_UF894,1000_QL80_.jpg" alt="">
+            <h2>Hulk</h2>
+
+        </div>
+        <div class="cards card3">
+            <img src="https://i.pinimg.com/736x/97/bf/27/97bf27becd0df4ff387b882572925416.jpg" alt="">
+            <h2>Captain</h2>
+        </div>
+        <div class="cards card4">
+            <img src="https://upload.wikimedia.org/wikipedia/en/thumb/d/d6/Superman_Man_of_Steel.jpg/250px-Superman_Man_of_Steel.jpg" alt="">
+            <h2>Superman</h2>
+        </div>
+    </div>
+</body>
+</html>

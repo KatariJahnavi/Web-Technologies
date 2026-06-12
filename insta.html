@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        margin:0px;
+        padding: 0px;
+        box-sizing: border-box;
+    }
+    img{
+        height: 500px;
+        width: 350px;
+    }
+    .parent{
+        height: 100vh;
+        width: 100vw;
+        display: flex;
+        align-items:center;
+        justify-content: space-evenly;
+        padding: 20px 300px;
+        justify-content: center;
+        
+
+    }
+    .child{
+        display: flex;
+        justify-content: center;
+        background-color: rgb(237, 239, 241); 
+    
+    }
+    input{
+
+        margin: 10px;
+        width: 250px;
+        padding: 10px ;
+        border-radius: 5px;
+    }
+    button{
+        width: 300px;
+        padding: 10px;
+        background-color: blue;
+        border-radius: 5px;
+        color: white;
+
+    }
+    header{
+        text-align: center;
+        font-weight: 200px;
+        font-size: 30px;
+    }
+    .divider{
+        display: flex;
+    }
+    ::-webkit-scrollbar{
+        display: none;
+    }
+    @media(width<700px){
+        .parent .imgs {
+       display: none;
+        }
+    }
+</style>
+<body>
+    <section class="parent">
+        <div class="imgs">
+            <img src="./landingpageinsta.jpeg" alt=""> <br>
+        </div>
+        <div class="child">
+       
+        
+        <form>
+         <header><b>Instagram</b></header> 
+            <input type="text" placeholder="Phone Number,Username or email address"> <br>
+            <input type="text" placeholder="Password"><br>
+            <button>login</button><br>
+            <a href="#">Log in with  facebook</a> <br>
+            <a href="#">Forgot Password</a>
+        </form>
+    </div>
+    
+        </div>
+     
+    </section>
+       
+   
+    
+</body>
+</html>
